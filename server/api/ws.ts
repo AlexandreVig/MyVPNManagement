@@ -63,7 +63,7 @@ function startPythonScript() {
 
   isRunning = true;
   
-  pythonProcess = spawn('python3', ['-u', scriptPath], {
+  pythonProcess = spawn('bash', ['-u', scriptPath], {
     cwd: repoPath,
     shell: false,
     stdio: ['ignore', 'pipe', 'pipe']
